@@ -1,0 +1,95 @@
+# ════════════════════════════════════════════════════
+#  🔴 SECRETS — NEVER COMMIT (security first)
+# ════════════════════════════════════════════════════
+.env
+*.env
+.env.*
+!.env.example
+**/service-account*.json
+**/service_account*.json
+**/serviceAccountKey.json
+**/*-key.json
+**/*-credentials.json
+**/google-services.json
+**/GoogleService-Info.plist
+
+# Node (Cloud Functions)
+functions/node_modules/
+functions/lib/
+
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# --- MUHIM QO'SHIMCHALAR (SIZNING KODINGIZGA QO'SHILDI) ---
+
+# 1. MAXFIY MA'LUMOTLAR
+# API kalitlari va boshqa sirlarni saqlaydigan .env faylini to'liq e'tiborsiz qoldirish.
+# BU JUDA MUHIM!
+.env
+
+# 2. FIREBASE KONFIGURATSIYA FAYLLARI
+# Bu fayllar sizning shaxsiy Firebase loyihangizga bog'langan.
+# Ularni omaviy repozitoriyga qo'shish tavsiya etilmaydi.
+/android/app/google-services.json
+/ios/Runner/GoogleService-Info.plist
+
+# 3. ANDROID ILOVANI IMZOLASH UCHUN MAXFIY KALIT
+# Play Market'ga chiqarish uchun ishlatiladigan .jks fayli.
+# BU ENG MUHIM QATORLARDAN BIRI! BU FAYLNI HECH QACHON GIT'GA QO'SHMANG!
+*.jks
+
+# 4. XCODE GENERATSIYA QILADIGAN FAYLLAR
+# Jamoada ishlaganda yoki boshqa kompyuterda ochganda muammo bo'lmasligi uchun
+# Xcode'ning foydalanuvchiga xos sozlamalarini e'tiborsiz qoldirish.
+/ios/Pods/
+/ios/Podfile.lock
+/ios/xcuserdata/
+/ios/DerivedData/
+
+# --- QO'SHIMCHALAR TUGADI ---
+
+/android/key.properties
+/android/app/keystore.jks
